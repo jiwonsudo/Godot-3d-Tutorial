@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://f82towaqli7b"]
+
+[ext_resource type="Texture2D" uid="uid://c21neuv3ucof5" path="res://models/chest_gold/chest_texture.png" id="1_2v8lo"]
+
+[resource]
+albedo_texture = ExtResource("1_2v8lo")
+metallic = 0.66
+metallic_specular = 0.6
+roughness = 0.77
